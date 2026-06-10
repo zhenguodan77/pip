@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip · 它的事，先问我</title>
+<meta name="description" content="Pip 是一款宠物陪伴 App：记录与毛孩子的点滴、生成专属宠物形象、24 小时宠物行为问答。">
+<style>
+  body {
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    margin: 0; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; color: #2a2520; background: #fbf6ec;
+    padding: 48px 24px 64px; box-sizing: border-box;
+  }
+  .icon {
+    width: 120px; height: 120px; border-radius: 27px;
+    box-shadow: 0 14px 40px rgba(74,58,42,.22);
+  }
+  h1 { font-size: 34px; letter-spacing: 8px; margin: 26px 0 0; }
+  .tagline { font-size: 16px; letter-spacing: 3px; color: #9a8a6e; margin-top: 10px; }
+  .desc {
+    max-width: 420px; font-size: 14.5px; line-height: 1.9; color: #5a5045;
+    margin-top: 28px;
+  }
+  .features {
+    list-style: none; padding: 0; margin: 30px 0 0;
+    font-size: 14px; color: #5a5045; line-height: 2.2;
+  }
+  .features li::before { content: "✦  "; color: #b08d52; }
+  .store {
+    margin-top: 36px; display: inline-block;
+    padding: 14px 34px; border-radius: 16px;
+    background: #2a2520; color: #fbf6ec; text-decoration: none;
+    font-size: 15px; letter-spacing: 2px;
+  }
+  .store.soon { background: rgba(42,37,32,.08); color: #9a8a6e; pointer-events: none; }
+  .note { font-size: 12px; color: #b8a98e; margin-top: 14px; }
+  .foot { margin-top: 56px; font-size: 12px; color: #b8a98e; }
+  .foot a { color: #b08d52; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<img class="icon" src="icon.png" alt="Pip 图标">
+<h1>Pip</h1>
+<div class="tagline">它的事，先问我</div>
+
+<p class="desc">
+  一款安静的宠物陪伴 App。<br>
+  把和毛孩子的每个瞬间挂上记忆树，<br>
+  为它生成专属的 Q 版形象，<br>
+  有问题，随时问懂它的朋友。
+</p>
+
+<ul class="features">
+  <li>记忆树 · 把瞬间挂在枝头，圣诞树般点亮</li>
+  <li>专属形象 · 一张照片，生成它的 Q 版画像</li>
+  <li>懂它的朋友 · 24 小时宠物行为问答</li>
+  <li>健康记录 · 体重与日常，安心追踪</li>
+</ul>
+
+<!-- 上架后：把下面这行换成
+     <a class="store" href="https://apps.apple.com/app/idXXXXXXXXX">App Store 下载</a> -->
+<span class="store soon">App Store 审核中 · 即将上架</span>
+<div class="note">敬请期待 🐾</div>
+
+<div class="foot">
+  <a href="https://zhenguodan77.github.io/pip-privacy/">隐私政策</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:zhenguodan77@gmail.com">联系我们</a>
+</div>
+
+</body>
+</html>
